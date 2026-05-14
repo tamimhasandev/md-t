@@ -1,0 +1,5 @@
+User-agent: *
+Disallow:
+# Common query string patterns
+Disallow: *q=*
+Disallow: *page=*
